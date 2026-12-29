@@ -1,3 +1,5 @@
+Last updated: 2026-12-02
+
 # مكتبة hvac للغة APL
 
 عميل HashiCorp Vault. كلمات عربية للغة APL تلف حزمة Python الحقيقية `hvac`.
